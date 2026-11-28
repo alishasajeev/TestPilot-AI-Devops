@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TestPilot AI | Requirement Intelligence</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">TestPilot AI</div>
+        <span class="module-name">Requirement Intelligence</span>
+    </header>
+
+    <main>
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+
+            <h1>Requirement Intelligence</h1>
+
+            <p>
+                Transform software requirements into structured
+                and meaningful test scenarios.
+            </p>
+
+        </section>
+
+
+        <!-- Manual Requirement Input -->
+        <section class="input-section">
+
+            <h2>Enter Software Requirement</h2>
+
+            <textarea
+                id="requirement"
+                placeholder="Example: The user should be able to log in using a valid email and password..."
+            ></textarea>
+
+            <button
+                id="analyzeBtn"
+                onclick="analyzeRequirement()"
+            >
+                Analyse Requirement
+            </button>
+
+            <p id="errorMessage"></p>
+
+        </section>
+
+
+        <!-- Document Upload Section -->
+        <section class="input-section">
+
+            <h2>Upload Requirement Document</h2>
+
+            <p>
+                Upload a text document containing your software requirements.
+            </p>
+
+            <div class="upload-area">
+
+                <input
+                    type="file"
+                    id="requirementFile"
+                    accept=".txt"
+                >
+
+                <p class="upload-info">
+                    Supported format: TXT
+                </p>
+
+            </div>
+
+            <button
+                id="uploadBtn"
+                onclick="uploadRequirementFile()"
+            >
+                Upload and Analyse
+            </button>
+
+            <p id="uploadError"></p>
+
+        </section>
+
+
+        <!-- Analysis Results -->
+        <section id="results" class="results hidden">
+
+            <h2>Requirement Analysis</h2>
+
+            <!-- Analysis Information -->
+            <div class="analysis-grid">
+
+                <div class="analysis-card">
+
+                    <h3>Identified Actions</h3>
+
+                    <div id="actions"></div>
+
+                </div>
+
+
+                <div class="analysis-card">
+
+                    <h3>Identified Conditions</h3>
+
+                    <div id="conditions"></div>
+
+                </div>
+
+
+                <div class="analysis-card">
+
+                    <h3>Expected Behaviours</h3>
+
+                    <div id="behaviours"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Generated Test Scenarios -->
+            <h2>Generated Test Scenarios</h2>
+
+            <p id="scenarioCount"></p>
+
+            <div id="testScenarios"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

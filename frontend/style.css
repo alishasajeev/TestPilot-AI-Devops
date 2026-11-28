@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #20243a;
+}
+
+header {
+    background: #ffffff;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #5145cd;
+}
+
+.module-name {
+    color: #687086;
+}
+
+main {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+.welcome {
+    margin-bottom: 35px;
+}
+
+.welcome h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    color: #697386;
+    line-height: 1.6;
+}
+
+.input-section,
+.analysis-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.input-section h2,
+.results h2 {
+    margin-bottom: 18px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: 15px;
+    border: 1px solid #d9dce5;
+    border-radius: 8px;
+    font-size: 15px;
+    resize: vertical;
+}
+
+button {
+    margin-top: 18px;
+    padding: 13px 25px;
+    background: #5145cd;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #4035ad;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#errorMessage {
+    color: #dc2626;
+    margin-top: 12px;
+}
+
+.hidden {
+    display: none;
+}
+
+.analysis-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.analysis-card h3 {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 7px 10px;
+    background: #eeedff;
+    color: #5145cd;
+    border-radius: 5px;
+    margin: 4px;
+    font-size: 13px;
+}
+
+.test-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 15px 0;
+    border-left: 4px solid #5145cd;
+}
+
+.test-card h3 {
+    margin-bottom: 12px;
+}
+
+.test-card p {
+    margin: 8px 0;
+    color: #555e70;
+    line-height: 1.5;
+}
+
+.test-type {
+    font-size: 12px;
+    font-weight: bold;
+    color: #5145cd;
+}
+
+@media (max-width: 700px) {
+    .analysis-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        padding: 18px;
+    }
+
+    .module-name {
+        font-size: 12px;
+    }
+}

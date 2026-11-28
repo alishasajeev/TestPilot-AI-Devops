@@ -1,0 +1,10 @@
+
+The system shall allow registered users to log in using their email address and password.
+
+When valid credentials are entered, the system should authenticate the user and redirect them to the dashboard.
+
+If an incorrect password or invalid email address is entered, the system should display an appropriate error message.
+
+The system should not allow users to submit the login form with empty fields.
+
+The password field should mask the entered characters to maintain user privacy.
