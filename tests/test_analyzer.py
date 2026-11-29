@@ -43,3 +43,12 @@ def test_action_is_not_duplicated():
     result = analyze_requirement(requirement)
 
     assert result["identified_actions"].count("login") == 1
+def test_analyze_multiple_actions():
+    requirement = (
+        "The user can login and submit the form."
+    )
+
+    result = analyze_requirement(requirement)
+
+    assert "login" in result["identified_actions"]
+    assert "submit" in result["identified_actions"]
